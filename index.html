@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Web To-Do List Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="todo-container">
+
+        <button id="themeToggle" onclick="toggleTheme()">🌙 Mode Gelap</button>
+
+        <h2>Rencana Hari Ini</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Cari tugas..."
+            oninput="searchTask()"
+        >
+
+        <div class="todo-input">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Tambah tugas baru..."
+            >
+            <button onclick="addTask()">Tambah</button>
+        </div>
+
+        <div class="filter-container">
+            <button class="filter-btn active" onclick="filterTasks('all')">Semua</button>
+            <button class="filter-btn" onclick="filterTasks('active')">Belum Selesai</button>
+            <button class="filter-btn" onclick="filterTasks('completed')">Selesai</button>
+        </div>
+
+        <ul id="taskList">
+        </ul>
+
+        <div class="todo-footer">
+            <span id="pendingCount">Kamu punya 0 tugas tersisa</span>
+
+            <button
+                onclick="clearAll()"
+                style="background-color: #e74c3c; padding: 5px 10px; font-size: 12px;"
+            >
+                Hapus Semua
+            </button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
